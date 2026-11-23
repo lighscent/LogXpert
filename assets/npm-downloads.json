@@ -1,13 +1,9 @@
 {
   "package": "logxpert",
-  "updated": "2026-11-22",
+  "updated": "2026-11-23",
   "window": "last 14 complete days (today excluded, npm has no current-day stats)",
-  "totalDownloads": 33,
+  "totalDownloads": 32,
   "daily": [
-    {
-      "day": "2026-11-08",
-      "downloads": 3
-    },
     {
       "day": "2026-11-09",
       "downloads": 2
@@ -59,13 +55,21 @@
     {
       "day": "2026-11-21",
       "downloads": 10
+    },
+    {
+      "day": "2026-11-22",
+      "downloads": 2
     }
   ],
   "versionCoverage": "last 7 days (npm versions API is last-week only)",
   "topVersions": [
     {
       "version": "2.2.1",
-      "downloads": 6
+      "downloads": 5
+    },
+    {
+      "version": "2.0.3",
+      "downloads": 2
     },
     {
       "version": "2.1.0",
@@ -80,32 +84,11 @@
       "downloads": 1
     },
     {
-      "version": "2.0.3",
-      "downloads": 1
-    },
-    {
       "version": "2.1.2",
       "downloads": 1
     }
   ],
   "snapshots": [
-    {
-      "day": "2026-11-09",
-      "versions": {
-        "0.1.0": 1,
-        "0.2.0": 1,
-        "1.0.2": 1,
-        "1.0.3": 1,
-        "1.0.4-0": 2,
-        "1.0.5": 1,
-        "2.0.0": 2,
-        "2.0.3": 3,
-        "2.1.0": 3,
-        "2.1.2": 3,
-        "2.2.0": 3,
-        "2.2.1": 10
-      }
-    },
     {
       "day": "2026-11-10",
       "versions": {
@@ -251,6 +234,17 @@
         "2.1.2": 1,
         "2.2.0": 2,
         "2.2.1": 6
+      }
+    },
+    {
+      "day": "2026-11-23",
+      "versions": {
+        "2.0.0": 1,
+        "2.0.3": 2,
+        "2.1.0": 2,
+        "2.1.2": 1,
+        "2.2.0": 2,
+        "2.2.1": 5
       }
     }
   ]

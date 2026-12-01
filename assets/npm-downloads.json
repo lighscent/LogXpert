@@ -1,13 +1,9 @@
 {
   "package": "logxpert",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "window": "last 14 complete days (today excluded, npm has no current-day stats)",
-  "totalDownloads": 35,
+  "totalDownloads": 37,
   "daily": [
-    {
-      "day": "2026-11-16",
-      "downloads": 0
-    },
     {
       "day": "2026-11-17",
       "downloads": 0
@@ -59,6 +55,10 @@
     {
       "day": "2026-11-29",
       "downloads": 1
+    },
+    {
+      "day": "2026-11-30",
+      "downloads": 2
     }
   ],
   "versionCoverage": "last 7 days (npm versions API is last-week only)",
@@ -68,84 +68,11 @@
       "downloads": 5
     },
     {
-      "version": "2.0.0",
-      "downloads": 2
-    },
-    {
-      "version": "0.1.0",
-      "downloads": 1
-    },
-    {
-      "version": "0.2.0",
-      "downloads": 1
-    },
-    {
-      "version": "0.3.0",
-      "downloads": 1
-    },
-    {
-      "version": "0.3.1",
-      "downloads": 1
-    },
-    {
-      "version": "0.3.2",
-      "downloads": 1
-    },
-    {
-      "version": "1.0.0",
-      "downloads": 1
-    },
-    {
-      "version": "1.0.1",
-      "downloads": 1
-    },
-    {
-      "version": "1.0.2",
-      "downloads": 1
-    },
-    {
-      "version": "1.0.3",
-      "downloads": 1
-    },
-    {
-      "version": "1.0.4-0",
-      "downloads": 1
-    },
-    {
-      "version": "1.0.5",
-      "downloads": 1
-    },
-    {
-      "version": "2.0.3",
-      "downloads": 1
-    },
-    {
       "version": "2.1.0",
-      "downloads": 1
-    },
-    {
-      "version": "2.1.2",
-      "downloads": 1
-    },
-    {
-      "version": "2.2.0",
       "downloads": 1
     }
   ],
   "snapshots": [
-    {
-      "day": "2026-11-17",
-      "versions": {
-        "0.1.0": 1,
-        "0.2.0": 1,
-        "2.0.0": 1,
-        "2.0.3": 1,
-        "2.1.0": 1,
-        "2.1.2": 1,
-        "2.2.0": 4,
-        "2.2.1": 7
-      }
-    },
     {
       "day": "2026-11-18",
       "versions": {
@@ -356,6 +283,13 @@
         "2.1.0": 1,
         "2.1.2": 1,
         "2.2.0": 1,
+        "2.2.1": 5
+      }
+    },
+    {
+      "day": "2026-12-01",
+      "versions": {
+        "2.1.0": 1,
         "2.2.1": 5
       }
     }

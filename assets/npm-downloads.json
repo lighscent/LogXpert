@@ -1,13 +1,9 @@
 {
   "package": "logxpert",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "window": "last 14 complete days (today excluded, npm has no current-day stats)",
-  "totalDownloads": 66,
+  "totalDownloads": 78,
   "daily": [
-    {
-      "day": "2026-11-26",
-      "downloads": 0
-    },
     {
       "day": "2026-11-27",
       "downloads": 1
@@ -59,102 +55,84 @@
     {
       "day": "2026-12-09",
       "downloads": 3
+    },
+    {
+      "day": "2026-12-10",
+      "downloads": 12
     }
   ],
   "versionCoverage": "last 7 days (npm versions API is last-week only)",
   "topVersions": [
     {
       "version": "2.2.1",
-      "downloads": 7
+      "downloads": 8
     },
     {
       "version": "0.1.0",
-      "downloads": 5
-    },
-    {
-      "version": "2.0.3",
-      "downloads": 5
+      "downloads": 6
     },
     {
       "version": "2.0.0",
+      "downloads": 5
+    },
+    {
+      "version": "2.2.0",
+      "downloads": 5
+    },
+    {
+      "version": "0.2.0",
+      "downloads": 4
+    },
+    {
+      "version": "1.0.0",
+      "downloads": 4
+    },
+    {
+      "version": "2.0.3",
       "downloads": 4
     },
     {
       "version": "2.1.0",
-      "downloads": 4
-    },
-    {
-      "version": "2.2.0",
-      "downloads": 4
-    },
-    {
-      "version": "0.2.0",
       "downloads": 3
     },
     {
       "version": "0.3.0",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "0.3.1",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "0.3.2",
-      "downloads": 3
-    },
-    {
-      "version": "1.0.0",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "1.0.1",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "1.0.2",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "1.0.3",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "1.0.4-0",
-      "downloads": 3
-    },
-    {
-      "version": "2.1.2",
-      "downloads": 3
+      "downloads": 2
     },
     {
       "version": "1.0.5",
       "downloads": 2
+    },
+    {
+      "version": "2.1.2",
+      "downloads": 2
     }
   ],
   "snapshots": [
-    {
-      "day": "2026-11-26",
-      "versions": {
-        "0.1.0": 1,
-        "0.2.0": 1,
-        "0.3.0": 1,
-        "0.3.1": 1,
-        "0.3.2": 1,
-        "1.0.0": 1,
-        "1.0.1": 1,
-        "1.0.2": 1,
-        "1.0.3": 1,
-        "1.0.4-0": 1,
-        "1.0.5": 1,
-        "2.0.0": 3,
-        "2.0.3": 3,
-        "2.1.0": 3,
-        "2.1.2": 2,
-        "2.2.0": 3,
-        "2.2.1": 7
-      }
-    },
     {
       "day": "2026-11-27",
       "versions": {
@@ -393,6 +371,28 @@
         "2.1.2": 3,
         "2.2.0": 4,
         "2.2.1": 7
+      }
+    },
+    {
+      "day": "2026-12-11",
+      "versions": {
+        "0.1.0": 6,
+        "0.2.0": 4,
+        "0.3.0": 2,
+        "0.3.1": 2,
+        "0.3.2": 2,
+        "1.0.0": 4,
+        "1.0.1": 2,
+        "1.0.2": 2,
+        "1.0.3": 2,
+        "1.0.4-0": 2,
+        "1.0.5": 2,
+        "2.0.0": 5,
+        "2.0.3": 4,
+        "2.1.0": 3,
+        "2.1.2": 2,
+        "2.2.0": 5,
+        "2.2.1": 8
       }
     }
   ]

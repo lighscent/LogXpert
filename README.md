@@ -4,7 +4,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/logxpert)](https://www.npmjs.com/package/logxpert)
 [![CI](https://github.com/lighscent/LogXpert/actions/workflows/ci.yml/badge.svg)](https://github.com/lighscent/LogXpert/actions)
 [![license](https://img.shields.io/github/license/lighscent/LogXpert)](LICENSE)
-[![node](https://img.shields.io/badge/node-%3E%3D18-43853d)](NODE_SUPPORT.md)
+[![node](https://img.shields.io/badge/node-%3E%3D22-43853d)](NODE_SUPPORT.md)
 
 Colorful console logging for Node.js with optional daily file rotation.
 
@@ -19,7 +19,7 @@ Colorful console logging for Node.js with optional daily file rotation.
 npm install logxpert
 ```
 
-Requires Node.js `>=18`. Recommended minimum: Node.js 22 LTS. See [NODE_SUPPORT.md](NODE_SUPPORT.md) for the full support policy.
+Requires Node.js `>=22`. See [NODE_SUPPORT.md](NODE_SUPPORT.md) for the full support policy.
 
 ## Quick start
 

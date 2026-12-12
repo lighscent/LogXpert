@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.3.1
+## 2.3.1-1
 - **Breaking:** require Node.js `>=22` (was `>=18`)
 - Security: benchmark workflow uses `npm ci --ignore-scripts`, so dependency lifecycle scripts cannot run in CI
 - Dev: bump the bunyan benchmark dependency to `^2.0.5`

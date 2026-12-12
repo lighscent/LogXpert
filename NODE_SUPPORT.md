@@ -4,9 +4,9 @@
 
 | Node.js | Status (upstream) | LogXpert support |
 | --- | --- | --- |
-| 18 (Hydrogen) | EOL since March 2025 | Minimum supported (`engines: >=18`), best effort only |
-| 20 (Iron) | EOL since March 2026 | Best effort only |
-| 22 (Jod) | LTS | **Recommended minimum** |
+| 18 (Hydrogen) | EOL since March 2025 | Not supported |
+| 20 (Iron) | EOL since March 2026 | Not supported |
+| 22 (Jod) | LTS | **Minimum supported** |
 | 24 (Krypton) | LTS (latest) | Fully supported |
 | 26 | Current | Fully supported |
 
@@ -14,9 +14,9 @@ Source: [Node.js release schedule](https://nodejs.org/en/about/previous-releases
 
 ## What this means
 
-- **Minimum supported (`>=18`):** the package declares `engines: >=18` and should install and run on Node.js 18. No guarantees beyond that.
-- **EOL versions (18, 20):** upstream no longer ships fixes, including security patches. Bugs reported on EOL versions are handled on a best-effort basis and may be closed with a recommendation to upgrade. We cannot ensure the absence of bugs on runtimes that receive no upstream maintenance.
-- **Recommended minimum (22):** Node.js 22 is the oldest LTS line. If you start a new project or report a bug, use 22 or newer.
+- **Minimum supported (`>=22`):** the package declares `engines: >=22` and installs and runs on Node.js 22 and newer. Versions below 22 are not supported.
+- **EOL versions (18, 20):** upstream no longer ships fixes, including security patches, and this package does not support them. Please upgrade before reporting an issue.
+- **Recommended (22 or 24):** Node.js 22 is the oldest supported LTS line; 24 is the latest LTS. For new projects, prefer 24.
 - **CI:** every push and pull request is tested on **22, 24 and 26** (see `.github/workflows/ci.yml`). Versions outside this matrix are not verified automatically.
 
 ## Upgrading Node.js

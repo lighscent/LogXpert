@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.1
+- **Breaking:** require Node.js `>=22` (was `>=18`)
+- Security: benchmark workflow uses `npm ci --ignore-scripts`, so dependency lifecycle scripts cannot run in CI
+- Dev: bump the bunyan benchmark dependency to `^2.0.5`
+- Internals: simplify `collectDayFiles()` (lower cognitive complexity, behavior unchanged)
+- Chore: remove the npm downloads graph workflow; regenerate the benchmark report for v2.3.0
+
 ## 2.3.0
 - Express: `app.use(log)` now works as a request-logging middleware — one `info` line per request (`method path status` + `{ method, url, status, duration }`), query strings stripped, `next()` always called; `app.set('logger', log)` documented
 

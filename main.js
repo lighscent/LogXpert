@@ -119,7 +119,41 @@ function createLoggerInstance(initial = {}) {
     logger.log(level, text, ...args);
   }
 
+  function handleMiddleware(req, res, next) {
+    try {
+      if (
+        typeof req.method === 'string' &&
+        typeof req.url === 'string' &&
+        res !== null && typeof res === 'object' &&
+        typeof res.end === 'function' &&
+        typeof res.once === 'function'
+      ) {
+        const started = Date.now();
+        let logged = false;
+        const done = () => {
+          if (logged) return;
+          logged = true;
+          const url = String(req.originalUrl || req.url).split('?')[0];
+          write('info', `${req.method} ${url} ${res.statusCode}`, {
+            method: req.method,
+            url,
+            status: res.statusCode,
+            duration: Date.now() - started,
+          });
+        };
+        res.once('finish', done);
+        res.once('close', done);
+      }
+    } catch {
+      // Ignore
+    }
+    next();
+  }
+
   function callable(message, ...meta) {
+    if (meta.length === 2 && typeof meta[1] === 'function' && message !== null && typeof message === 'object') {
+      return handleMiddleware(message, meta[0], meta[1]);
+    }
     write('info', message, ...meta);
   }
 
@@ -141,7 +175,7 @@ function createLoggerInstance(initial = {}) {
     ['error', 'warn', 'info', 'debug', 'http', 'verbose', 'silly'],
   );
   callable.close = () => {
-    if (fileTransport) { logger.remove(fileTransport); try { fileTransport.close?.(); } catch {} fileTransport = null; }
+    if (fileTransport) { logger.remove(fileTransport); try { fileTransport.close?.(); } catch { } fileTransport = null; }
   };
   callable.createLogger = (opts = {}) => createLoggerInstance(opts);
   callable._winston = logger;

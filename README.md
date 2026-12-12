@@ -88,6 +88,32 @@ const apiLog = createLogger({ level: 'info' }); // independent instance
 const child = log.child({ service: 'api' }); // bound context
 ```
 
+## Express
+
+Pass the logger straight to `app.use` — it logs one `info` line per request and always
+calls `next()`:
+
+```js
+const express = require('express');
+const log = require('logxpert');
+
+const app = express();
+app.use(log);            // [info]: GET /users 200 {"method":"GET","url":"/users",...}
+app.set('logger', log);  // read it later with req.app.get('logger')
+
+app.get('/users', (req, res) => {
+  req.app.get('logger').info('handling users');
+  res.json([]);
+});
+```
+
+Notes:
+
+- Request lines use the `info` level, so they appear at `level: 'info'` and above.
+- Query strings are not logged: `/users?token=...` is recorded as `/users`.
+- Use `app.use(log)` (a 3-arg middleware). `app.get('/path', log)` is not supported —
+  Express passes no `next` there, so it cannot be told apart from a normal log call.
+
 ## Full configuration (copy-paste)
 
 ```js
@@ -121,10 +147,6 @@ Legacy aliases: `appName` (= `prefix`), `filename`/`pattern` (= `filePattern`), 
 Security: messages are stripped of ANSI escapes and control characters (except `\n`, `\t`); file patterns escaping the log folder (`..`, absolute paths) are rejected.
 
 Reliability: a failing transport never throws and never loops — the error goes to `onError(err, transport, entry)` passed to `createLogger()`, defaulting to a raw stderr line.
-
-## Download stats
-
-[![npm downloads](assets/npm-downloads.svg)](https://www.npmjs.com/package/logxpert)
 
 ## Benchmarks
 

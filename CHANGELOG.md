@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.3.0
+- Express: `app.use(log)` now works as a request-logging middleware — one `info` line per request (`method path status` + `{ method, url, status, duration }`), query strings stripped, `next()` always called; `app.set('logger', log)` documented
+
 ## 2.2.1
 - Fix `zippedArchive`: one archive per day — date change merges all same-day logs (in order) into a single `<prefix>-<date>.log.gz` instead of one `.gz` per `runNumber`/`maxSize` split; `maxSize` splits stay plain `.log` until day rollover
 - Automatic JSON Lines rendering: object messages are logged as JSON, strings keep the historic text format (console + file, per entry, no config needed)

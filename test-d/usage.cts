@@ -16,3 +16,15 @@ child.warn('careful');
 const inst: log.LogXpert = log.createLogger({ level: 'info' });
 inst.close();
 log.close();
+
+// Express compatibility: the callable satisfies a standard RequestHandler shape,
+// so `app.use(log)` type-checks without importing Express types.
+type ExpressRequest = { method: string; url: string; originalUrl?: string };
+type ExpressResponse = {
+  statusCode: number;
+  end: () => void;
+  once: (event: string, listener: () => void) => void;
+};
+type ExpressNext = (err?: unknown) => void;
+const expressHandler: (req: ExpressRequest, res: ExpressResponse, next: ExpressNext) => void = log;
+void expressHandler;

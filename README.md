@@ -151,7 +151,7 @@ Reliability: a failing transport never throws and never loops — the error goes
 ## Benchmarks
 
 <!-- bench-report:start -->
-Latest: [v2.3.1](benchmarks/reports/v2.3.1/REPORT.md) — [all version reports](benchmarks/reports/)
+Latest: [v2.3.1-1](benchmarks/reports/v2.3.1-1/REPORT.md) — [all version reports](benchmarks/reports/)
 <!-- bench-report:end -->
 
 ## License

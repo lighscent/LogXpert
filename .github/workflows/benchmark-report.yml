@@ -23,7 +23,7 @@ jobs:
       - name: Read version from package.json
         run: echo "TAG=v$(node -p "require('./package.json').version")" >> "$GITHUB_ENV"
 
-      - run: npm ci
+      - run: npm ci --ignore-scripts
 
       - run: npm run bench
 
